@@ -37,7 +37,7 @@ hide:
 
 -   **[Neuromorphic Processor eXpress (NPX)](https://npx-soc.readthedocs.io/)**
 
-    Lightweight neuromorphic SoCs, from spike-based learning to FPGA prototyping.
+    Lightweight neuromorphic processors, from spike-based learning to FPGA prototyping.
 
 -   **[AI RISC-V eXpress (ARX)](arx/index.md)**
 
